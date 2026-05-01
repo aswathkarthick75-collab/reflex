@@ -3,11 +3,13 @@
  *  Awwwards-Level Scrollytelling Experience
  */
 
-import React from 'react'
 import ScrollCanvas from '../components/ScrollCanvas'
+import { useLenis } from './useLenis'
 import './App.css'
 
 export default function App() {
+  useLenis()
+
   return (
     <main className="bg-[#050505]">
       {/* Primary Experience Container */}
